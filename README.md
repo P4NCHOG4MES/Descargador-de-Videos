@@ -1,6 +1,14 @@
-﻿# Descargador de Videos
+# Descargador de Videos
 
-Proyecto subido automáticamente desde mi portafolio local.
+Aplicación web ligera desarrollada en **Python** con interfaz web (`templates/index.html`, `static/script.js`, `static/style.css`) para descargar videos directamente desde el navegador.
 
-## Descripción
-Pendiente de añadir descripción detallada, capturas e instrucciones de uso.
+## Tecnologías utilizadas
+
+* **Backend:** Python (`app.py`)
+* **Frontend:** HTML, CSS y JavaScript
+
+## Instalación y ejecución
+
+1. Clona este repositorio:
+   ```bash
+   git clone [https://github.com/P4NCHOG4MES/Descargador-de-Videos.git](https://github.com/P4NCHOG4MES/Descargador-de-Videos.git)
